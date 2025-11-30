@@ -1,0 +1,240 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36 Edg/138.0.0.0" version="28.0.5">
+  <diagram name="第 1 页" id="maPYn3QPkS-mwdQi_U8z">
+    <mxGraphModel dx="1930" dy="783" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="yRalnwJYF8iXiBB20dQ2-1" target="yRalnwJYF8iXiBB20dQ2-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-1" value="开始" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="364" y="250" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="yRalnwJYF8iXiBB20dQ2-3" target="yRalnwJYF8iXiBB20dQ2-8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="415" y="370" />
+              <mxPoint x="144" y="370" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="yRalnwJYF8iXiBB20dQ2-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="685" y="389" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="415" y="370" />
+              <mxPoint x="685" y="370" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="yRalnwJYF8iXiBB20dQ2-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="320" y="389" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="415" y="370" />
+              <mxPoint x="320" y="370" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="yRalnwJYF8iXiBB20dQ2-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="510" y="389" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="415" y="370" />
+              <mxPoint x="510" y="370" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-3" value="初始化4个超声波传感器、RGB灯带、屏幕、WiFi模块、按钮" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="230" y="306" width="370" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="yRalnwJYF8iXiBB20dQ2-8" target="yRalnwJYF8iXiBB20dQ2-33">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="144" y="440" />
+              <mxPoint x="415" y="440" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-8" value="启动超声波传感器1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="59" y="389" width="170" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-60" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="yRalnwJYF8iXiBB20dQ2-13" target="yRalnwJYF8iXiBB20dQ2-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-65" value="是" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="yRalnwJYF8iXiBB20dQ2-60">
+          <mxGeometry x="-0.9002" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-13" value="1号检测满值率是否&amp;gt;75？" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="10" y="541" width="190" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-62" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="yRalnwJYF8iXiBB20dQ2-15" target="yRalnwJYF8iXiBB20dQ2-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-66" value="是" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="yRalnwJYF8iXiBB20dQ2-62">
+          <mxGeometry x="-0.8003" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-15" value="2号检测满值率是否&amp;gt;75？" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="215" y="541" width="190" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-63" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="yRalnwJYF8iXiBB20dQ2-17" target="yRalnwJYF8iXiBB20dQ2-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-67" value="是" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="yRalnwJYF8iXiBB20dQ2-63">
+          <mxGeometry x="-0.8004" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-17" value="3号检测满值率是否&amp;gt;75？" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="425" y="541" width="190" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-64" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="yRalnwJYF8iXiBB20dQ2-19" target="yRalnwJYF8iXiBB20dQ2-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-68" value="是" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="yRalnwJYF8iXiBB20dQ2-64">
+          <mxGeometry x="-0.9083" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-19" value="4号检测满值率是否&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;gt;75？&lt;/span&gt;" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="630" y="541" width="190" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-29" value="规划回收最优路径，上传路径到云端，显示屏显示最优回收路径" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="240" y="653" width="350" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-35" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="yRalnwJYF8iXiBB20dQ2-30" target="yRalnwJYF8iXiBB20dQ2-33">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-30" value="启动超声波传感器2" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="235" y="389" width="170" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-37" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="yRalnwJYF8iXiBB20dQ2-31" target="yRalnwJYF8iXiBB20dQ2-33">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-31" value="启动超声波传感器3" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="425" y="389" width="170" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="yRalnwJYF8iXiBB20dQ2-32" target="yRalnwJYF8iXiBB20dQ2-33">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="685" y="440" />
+              <mxPoint x="415" y="440" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-32" value="启动超声波传感器4" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="600" y="389" width="170" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-33" value="4个超声波传感器实时检测满值率、实时上传检测数据到云端数据库并通过显示屏显示数据" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="170" y="460" width="490" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="yRalnwJYF8iXiBB20dQ2-33" target="yRalnwJYF8iXiBB20dQ2-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="yRalnwJYF8iXiBB20dQ2-33" target="yRalnwJYF8iXiBB20dQ2-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="yRalnwJYF8iXiBB20dQ2-33" target="yRalnwJYF8iXiBB20dQ2-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="yRalnwJYF8iXiBB20dQ2-33" target="yRalnwJYF8iXiBB20dQ2-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-51" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="yRalnwJYF8iXiBB20dQ2-13" target="yRalnwJYF8iXiBB20dQ2-13">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-10" y="561" />
+              <mxPoint x="-10" y="521" />
+              <mxPoint x="105" y="521" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-56" value="否" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="yRalnwJYF8iXiBB20dQ2-51">
+          <mxGeometry x="0.0194" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-52" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="yRalnwJYF8iXiBB20dQ2-15" target="yRalnwJYF8iXiBB20dQ2-15">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="210" y="561" />
+              <mxPoint x="210" y="521" />
+              <mxPoint x="310" y="521" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-57" value="否" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="yRalnwJYF8iXiBB20dQ2-52">
+          <mxGeometry x="-0.7152" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-53" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="yRalnwJYF8iXiBB20dQ2-17" target="yRalnwJYF8iXiBB20dQ2-17">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="420" y="561" />
+              <mxPoint x="420" y="521" />
+              <mxPoint x="520" y="521" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-58" value="否" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="yRalnwJYF8iXiBB20dQ2-53">
+          <mxGeometry x="-0.6949" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-55" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="yRalnwJYF8iXiBB20dQ2-19" target="yRalnwJYF8iXiBB20dQ2-19">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="620" y="561" />
+              <mxPoint x="620" y="521" />
+              <mxPoint x="725" y="521" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-59" value="否" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="yRalnwJYF8iXiBB20dQ2-55">
+          <mxGeometry x="-0.6267" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-73" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="yRalnwJYF8iXiBB20dQ2-69" target="yRalnwJYF8iXiBB20dQ2-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="415" y="760" />
+              <mxPoint x="-20" y="760" />
+              <mxPoint x="-20" y="321" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-74" value="是" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="yRalnwJYF8iXiBB20dQ2-73">
+          <mxGeometry x="-0.5804" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-69" value="是否按下按钮" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="320" y="710" width="190" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-70" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="yRalnwJYF8iXiBB20dQ2-29" target="yRalnwJYF8iXiBB20dQ2-69">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-71" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="yRalnwJYF8iXiBB20dQ2-69" target="yRalnwJYF8iXiBB20dQ2-69">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="300" y="725" />
+              <mxPoint x="300" y="690" />
+              <mxPoint x="415" y="690" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yRalnwJYF8iXiBB20dQ2-72" value="否" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="yRalnwJYF8iXiBB20dQ2-71">
+          <mxGeometry x="-0.5838" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
